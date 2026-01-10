@@ -5,4 +5,4 @@
 在此期间内需要做的事情是：等待仓库更新。[更新链接](https://github.com/WERTYUS11/VOICEVOX/releases)
 
 * 更新
-在Releases下载新版的voicevox(标有letest),下载后正常
+在Releases下载新版的voicevox(标有letest),下载后正常运行即可
